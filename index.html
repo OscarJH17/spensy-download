@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#120a24">
+  <meta name="description" content="Track expenses, income and savings privately with Spensy. Download the Android app on Google Play.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Spensy | Private Expense Tracker">
+  <meta property="og:description" content="See where your money goes. Get Spensy on Google Play.">
+  <meta property="og:url" content="https://oscarjh17.github.io/spensy-download/">
+  <meta property="og:image" content="https://oscarjh17.github.io/spensy-download/assets/preview.png">
+  <title>Spensy | Private Expense Tracker</title>
+  <link rel="canonical" href="https://oscarjh17.github.io/spensy-download/">
+  <link rel="icon" href="./assets/spensy.png" type="image/png">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./download.js" defer></script>
+</head>
+<body>
+  <div class="page">
+    <header class="header">
+      <a class="brand" href="./">
+        <img src="./assets/spensy.png" width="42" height="42" alt="">
+        <span>Spensy</span>
+      </a>
+      <a class="privacy" href="https://sites.google.com/view/spensy/home">Privacy policy</a>
+    </header>
+
+    <main class="hero">
+      <section class="hero-copy" aria-labelledby="headline">
+        <h1 id="headline">See where your<br class="wide-only"> <span>money goes.</span></h1>
+        <p class="intro">Track your spending, set monthly budgets, and see what’s left. Spensy works offline and keeps your financial records on your device.</p>
+
+        <a class="download" id="play-store-link" href="https://play.google.com/store/apps/details?id=com.spensy.app" target="_blank" rel="noopener">
+          <span>Get it on Google Play</span><span aria-hidden="true">↗</span>
+        </a>
+        <p class="platform">For Android · No sign-up or ads</p>
+
+        <details class="help">
+          <summary>Google Play won’t open in Instagram?</summary>
+          <p>In Instagram’s browser menu, choose <strong>Open in browser</strong>, then tap the Google Play button again.</p>
+          <div class="copy-row">
+            <input id="copy-url" type="url" value="https://play.google.com/store/apps/details?id=com.spensy.app" aria-label="Google Play URL" readonly>
+            <button id="copy-link" type="button" hidden>Copy link</button>
+          </div>
+          <p id="copy-status" aria-live="polite"></p>
+        </details>
+      </section>
+
+      <figure class="app-preview">
+        <div class="screen">
+          <img src="./assets/insights.png" width="1080" height="2400" alt="Spensy’s Insights screen showing an expense breakdown and daily spending chart.">
+        </div>
+        <figcaption>Spending by category in Spensy</figcaption>
+      </figure>
+    </main>
+  </div>
+</body>
+</html>
